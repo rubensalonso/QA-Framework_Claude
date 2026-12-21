@@ -5,11 +5,11 @@
 
 # Núcleo
 playwright>=1.47,<2
-pytest>=8.3,<10
-pytest-playwright>=0.5.2,<1
+pytest>=9.2.0,<10
+pytest-playwright>=0.10.0,<1
 
 # Plugins de pytest
-pytest-xdist>=3.6,<4           # ejecución en paralelo (-n auto)
+pytest-xdist>=3.9.0,<4           # ejecución en paralelo (-n auto)
 pytest-rerunfailures>=14,<17   # reintentos controlados (solo en CI, ver README)
 pytest-timeout>=2.3,<3         # corta tests colgados
 pytest-html>=4.1,<5            # reporte HTML autocontenido
